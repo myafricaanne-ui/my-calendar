@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>專屬行事曆</title>
+  <!-- 連結 PWA 設定檔 -->
+  <link rel="manifest" href="manifest.json">
+  <!-- iOS 專屬圖示與全螢幕設定 -->
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+</head>
+<body style="margin:0; padding:0;">
+  <!-- 這裡放入你的 Google 日曆嵌入碼，或自訂日曆與表單介面 -->
+  <iframe src="https://calendar.google.com/calendar/embed?src=426785b314f54422d6844b67c21a2410849f4795f83d5994386212e668bf6bf9%40group.calendar.google.com&ctz=Asia%2FTaipei" style="border: 0" width="800" height="600" frameborder="0" scrolling="no"></iframe" style="border:0; width:100vw; height:100vh;"></iframe>
+
+  <script>
+    // 註冊 Service Worker
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js');
+    }
+  </script>
+</body>
+</html>
